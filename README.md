@@ -5,7 +5,7 @@ Multimodal handwritten digit classification on the MNIST dataset using a logisti
 ## Files
 
 - `Handwritten_Digits_Classification.ipynb` - Google Colab notebook containing the classification model
-- `0.jpg` through `9.jpg` - Sample digit images for testing
+- `digits/0.jpg` through `digits/9.jpg` - Sample digit images for testing
 
 ## Requirements
 
