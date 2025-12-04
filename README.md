@@ -1,10 +1,10 @@
 # Handwritten Digits Classification
 
-A machine learning project for classifying handwritten digits (0-9) using the MNIST dataset.
+Multimodal handwritten digit classification on the MNIST dataset using a logistic regression model, implemented and run in Google Colab.
 
 ## Files
 
-- `Handwritten_Digits_Classification.ipynb` - Jupyter notebook containing the classification model
+- `Handwritten_Digits_Classification.ipynb` - Google Colab notebook containing the classification model
 - `0.jpg` through `9.jpg` - Sample digit images for testing
 
 ## Requirements
@@ -17,5 +17,5 @@ A machine learning project for classifying handwritten digits (0-9) using the MN
 
 ## Usage
 
-Open the Jupyter notebook and run the cells to train and evaluate the model.
+Open the notebook in Google Colab and run the cells to train and evaluate the model.
 
